@@ -1,0 +1,37 @@
+
+## Recommended .gitignore
+
+```gitignore
+# PostgreSQL
+*.dump
+*.sql.backup
+*.psql
+pgdata/
+postgres-data/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.code-workspace
+*.swo
+*.swp
+
+# Temporary files
+*.tmp
+*.temp
+*~
